@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="runners.TestRunner" time="61.46" tests="4" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\nasad\.cache\selenium\chromedriver\win64\150.0.7871.124\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\nasad\Desktop\Assesment\Assignment\target\test-classes;C:\Users\nasad\Desktop\Assesment\Assignment\target\classes;C:\Users\nasad\.m2\repository\junit\junit\3.8.1\junit-3.8.1.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-java\4.43.0\selenium-java-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-api\4.43.0\selenium-api-4.43.0.jar;C:\Users\nasad\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.43.0\selenium-chrome-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.43.0\selenium-chromium-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-json\4.43.0\selenium-json-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.43.0\selenium-manager-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v145\4.43.0\selenium-devtools-v145-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v146\4.43.0\selenium-devtools-v146-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v147\4.43.0\selenium-devtools-v147-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.43.0\selenium-edge-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.43.0\selenium-firefox-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-http\4.43.0\selenium-http-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.43.0\selenium-ie-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.43.0\selenium-remote-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\nasad\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\nasad\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\nasad\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-api\1.60.1\opentelemetry-api-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-context\1.60.1\opentelemetry-context-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-common\1.60.1\opentelemetry-common-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.60.1\opentelemetry-exporter-logging-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.60.1\opentelemetry-sdk-common-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.60.1\opentelemetry-sdk-extension-autoconfigure-spi-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.60.1\opentelemetry-sdk-extension-autoconfigure-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.60.1\opentelemetry-sdk-trace-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.60.1\opentelemetry-sdk-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.60.1\opentelemetry-sdk-metrics-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.60.1\opentelemetry-sdk-logs-1.60.1.jar;C:\Users\nasad\.m2\repository\net\bytebuddy\byte-buddy\1.18.8-jdk5\byte-buddy-1.18.8-jdk5.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-os\4.43.0\selenium-os-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.43.0\selenium-safari-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-support\4.43.0\selenium-support-4.43.0.jar;C:\Users\nasad\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\nasad\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\nasad\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\nasad\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-java\7.34.3\cucumber-java-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-core\7.34.3\cucumber-core-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-gherkin\7.34.3\cucumber-gherkin-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.34.3\cucumber-gherkin-messages-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\gherkin\36.1.0\gherkin-36.1.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\messages\30.1.0\messages-30.1.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\messages-ndjson\0.3.2\messages-ndjson-0.3.2.jar;C:\Users\nasad\.m2\repository\io\cucumber\pretty-formatter\2.4.1\pretty-formatter-2.4.1.jar;C:\Users\nasad\.m2\repository\io\cucumber\query\14.7.0\query-14.7.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\teamcity-formatter\0.2.0\teamcity-formatter-0.2.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\testng-xml-formatter\0.7.0\testng-xml-formatter-0.7.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\usage-formatter\0.1.0\usage-formatter-0.1.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\tag-expressions\8.1.0\tag-expressions-8.1.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-expressions\18.1.0\cucumber-expressions-18.1.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-json-formatter\0.3.2\cucumber-json-formatter-0.3.2.jar;C:\Users\nasad\.m2\repository\io\cucumber\datatable\7.34.3\datatable-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-plugin\7.34.3\cucumber-plugin-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\docstring\7.34.3\docstring-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\html-formatter\22.3.0\html-formatter-22.3.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\junit-xml-formatter\0.11.0\junit-xml-formatter-0.11.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\ci-environment\12.0.0\ci-environment-12.0.0.jar;C:\Users\nasad\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-testng\7.34.3\cucumber-testng-7.34.3.jar;C:\Users\nasad\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\nasad\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\nasad\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\nasad\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\nasad\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\nasad\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\nasad\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\nasad\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\nasad\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\nasad\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\nasad\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\nasad\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\nasad\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\nasad\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\nasad\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;C:\Users\nasad\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\nasad\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\nasad\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\nasad\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\nasad\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\nasad\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;C:\Users\nasad\.m2\repository\org\apache\logging\log4j\log4j-api\2.24.0\log4j-api-2.24.0.jar;C:\Users\nasad\.m2\repository\org\apache\logging\log4j\log4j-core\2.24.0\log4j-core-2.24.0.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="dataproviderthreadcount" value=""/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\nasad\AppData\Local\Temp\surefire17815380618641564231\surefirebooter-20260717233523629_3.jar C:\Users\nasad\AppData\Local\Temp\surefire17815380618641564231 2026-07-17T23-35-23_363-jvmRun1 surefire-20260717233523629_1tmp surefire_0-20260717233523629_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\nasad\Desktop\Assesment\Assignment\target\test-classes;C:\Users\nasad\Desktop\Assesment\Assignment\target\classes;C:\Users\nasad\.m2\repository\junit\junit\3.8.1\junit-3.8.1.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-java\4.43.0\selenium-java-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-api\4.43.0\selenium-api-4.43.0.jar;C:\Users\nasad\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.43.0\selenium-chrome-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.43.0\selenium-chromium-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-json\4.43.0\selenium-json-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.43.0\selenium-manager-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v145\4.43.0\selenium-devtools-v145-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v146\4.43.0\selenium-devtools-v146-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v147\4.43.0\selenium-devtools-v147-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.43.0\selenium-edge-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.43.0\selenium-firefox-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-http\4.43.0\selenium-http-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.43.0\selenium-ie-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.43.0\selenium-remote-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\nasad\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\nasad\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\nasad\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-api\1.60.1\opentelemetry-api-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-context\1.60.1\opentelemetry-context-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-common\1.60.1\opentelemetry-common-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.60.1\opentelemetry-exporter-logging-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.60.1\opentelemetry-sdk-common-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.60.1\opentelemetry-sdk-extension-autoconfigure-spi-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.60.1\opentelemetry-sdk-extension-autoconfigure-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.60.1\opentelemetry-sdk-trace-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.60.1\opentelemetry-sdk-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.60.1\opentelemetry-sdk-metrics-1.60.1.jar;C:\Users\nasad\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.60.1\opentelemetry-sdk-logs-1.60.1.jar;C:\Users\nasad\.m2\repository\net\bytebuddy\byte-buddy\1.18.8-jdk5\byte-buddy-1.18.8-jdk5.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-os\4.43.0\selenium-os-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.43.0\selenium-safari-driver-4.43.0.jar;C:\Users\nasad\.m2\repository\org\seleniumhq\selenium\selenium-support\4.43.0\selenium-support-4.43.0.jar;C:\Users\nasad\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\nasad\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\nasad\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\nasad\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-java\7.34.3\cucumber-java-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-core\7.34.3\cucumber-core-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-gherkin\7.34.3\cucumber-gherkin-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.34.3\cucumber-gherkin-messages-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\gherkin\36.1.0\gherkin-36.1.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\messages\30.1.0\messages-30.1.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\messages-ndjson\0.3.2\messages-ndjson-0.3.2.jar;C:\Users\nasad\.m2\repository\io\cucumber\pretty-formatter\2.4.1\pretty-formatter-2.4.1.jar;C:\Users\nasad\.m2\repository\io\cucumber\query\14.7.0\query-14.7.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\teamcity-formatter\0.2.0\teamcity-formatter-0.2.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\testng-xml-formatter\0.7.0\testng-xml-formatter-0.7.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\usage-formatter\0.1.0\usage-formatter-0.1.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\tag-expressions\8.1.0\tag-expressions-8.1.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-expressions\18.1.0\cucumber-expressions-18.1.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-json-formatter\0.3.2\cucumber-json-formatter-0.3.2.jar;C:\Users\nasad\.m2\repository\io\cucumber\datatable\7.34.3\datatable-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-plugin\7.34.3\cucumber-plugin-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\docstring\7.34.3\docstring-7.34.3.jar;C:\Users\nasad\.m2\repository\io\cucumber\html-formatter\22.3.0\html-formatter-22.3.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\junit-xml-formatter\0.11.0\junit-xml-formatter-0.11.0.jar;C:\Users\nasad\.m2\repository\io\cucumber\ci-environment\12.0.0\ci-environment-12.0.0.jar;C:\Users\nasad\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\nasad\.m2\repository\io\cucumber\cucumber-testng\7.34.3\cucumber-testng-7.34.3.jar;C:\Users\nasad\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\nasad\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\nasad\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\nasad\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\nasad\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\nasad\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\nasad\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\nasad\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\nasad\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\nasad\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\nasad\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\nasad\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\nasad\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\nasad\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\nasad\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;C:\Users\nasad\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\nasad\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\nasad\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\nasad\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\nasad\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\nasad\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;C:\Users\nasad\.m2\repository\org\apache\logging\log4j\log4j-api\2.24.0\log4j-api-2.24.0.jar;C:\Users\nasad\.m2\repository\org\apache\logging\log4j\log4j-core\2.24.0\log4j-core-2.24.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\nasad"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="style.color" value="always"/>
+    <property name="basedir" value="C:\Users\nasad\Desktop\Assesment\Assignment"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\nasad\AppData\Local\Temp\surefire17815380618641564231\surefirebooter-20260717233523629_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.19+10"/>
+    <property name="user.name" value="nasad"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="browser" value=""/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.19+10"/>
+    <property name="localRepository" value="C:\Users\nasad\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\nasad\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.19"/>
+    <property name="cucumber.filter.tags" value=""/>
+    <property name="user.dir" value="C:\Users\nasad\Desktop\Assesment\Assignment"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:/Users/nasad/Desktop/eclipse-jee-2024-06-R-win32-x86_64/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.11.v20260515-1531/jre/bin/server;C:/Users/nasad/Desktop/eclipse-jee-2024-06-R-win32-x86_64/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.11.v20260515-1531/jre/bin;C:/Users/nasad/Desktop/eclipse-jee-2024-06-R-win32-x86_64/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.3.v20240426-1530/jre/bin/server;C:/Users/nasad/Desktop/eclipse-jee-2024-06-R-win32-x86_64/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.3.v20240426-1530/jre/bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.482.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\nodejs\;C:\Program Files\PuTTY\;C:\Users\nasad\AppData\Local\Microsoft\WindowsApps;C:\Users\nasad\AppData\Local\Programs\Git\cmd;C:\Users\nasad\AppData\Roaming\npm;C:\Users\nasad\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\nasad\AppData\Local\GitHubDesktop\bin;C:\Users\nasad\Desktop\eclipse-jee-2024-06-R-win32-x86_64\eclipse;;C:\Users\nasad\Desktop\eclipse-jee-2024-06-R-win32-x86_64\eclipse;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.19+10"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Validate slide count title and duration&quot;, &quot;Validate Footer Hyperlinks&quot;](1)" classname="runners.TestRunner" time="19.911">
+    <system-out><![CDATA[
+@CP_Jackets @CP_Jackets_tc1 @AssesmentRegression
+Scenario: Extract Jacket details from Mens category and save it in text file  # src/test/resources/features/CP_Jackets.feature:7
+
+@CP_VideoFeeds @CP_TC2 @CP_validate_video_tc2 @AssesmentRegression
+Scenario: Verify the count of video feeds under news & features and also verify Number of video feeds olderthan or equal to three days # src/test/resources/features/CP_VideoFeeds.feature:7
+
+@DP2_FooterLinks @DP2_TC4 @DP2_Footerlinks_tc4 @AssesmentRegression
+Scenario: Validate slide count title and duration        # src/test/resources/features/DP2_FooterLinks.feature:6
+
+@DP1_Slides @DP1_TC3 @DP1_Slide_TC3 @AssesmentRegression
+Scenario: Validate slide count title and duration             # src/test/resources/features/DP1_Slides.feature:5
+2026-07-17 23:35:25 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Starting Scenario : Verify the count of video feeds under news & features and also verify Number of video feeds olderthan or equal to three days
+2026-07-17 23:35:25 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Starting Scenario : Validate slide count title and duration
+2026-07-17 23:35:25 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Starting Scenario : Validate slide count title and duration
+2026-07-17 23:35:25 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - Starting Scenario : Extract Jacket details from Mens category and save it in text file
+Driver Created Successfully
+Started scenario: Extract Jacket details from Mens category and save it in text file
+2026-07-17T18:05:30.776362800Z TestNG-PoolService-1 WARN The Logger businesslayer.DP1SlidesBL was created with the message factory org.apache.logging.log4j.message.ReusableMessageFactory@3aa21606 and is now requested with a null message factory (defaults to org.apache.logging.log4j.message.ParameterizedMessageFactory), which may create log events with unexpected formatting.
+Driver Created Successfully
+Started scenario: Validate slide count title and duration
+2026-07-17T18:05:30.806309900Z TestNG-PoolService-4 WARN The Logger businesslayer.DP1SlidesBL was created with the message factory org.apache.logging.log4j.message.ReusableMessageFactory@3aa21606 and is now requested with a null message factory (defaults to org.apache.logging.log4j.message.ParameterizedMessageFactory), which may create log events with unexpected formatting.
+BasePage Driver = ChromeDriver: chrome on windows (a15d064d69357955fe3eecdd3ea58274)
+BasePage Driver = ChromeDriver: chrome on windows (910276c39af5fca8dfdde349060c70fc)
+2026-07-17 23:35:30 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Launching Application with DP1 url
+2026-07-17 23:35:30 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - Launching Application with CP url
+Driver Created Successfully
+Started scenario: Verify the count of video feeds under news & features and also verify Number of video feeds olderthan or equal to three days
+BasePage Driver = ChromeDriver: chrome on windows (5950bfac33b20ddb6e9c2c68d59dd9df)
+2026-07-17 23:35:30 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Launching Application with CP url
+Driver Created Successfully
+Started scenario: Validate slide count title and duration
+BasePage Driver = ChromeDriver: chrome on windows (86e6c4d23bda305c2591c6977d9690d5)
+2026-07-17 23:35:31 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Launching Application with DP1 url
+  âœ” Given User launches CP application                                        # stepDefinitions.CPJackets.user_launches_cp_application()
+2026-07-17 23:35:34 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - closing the popup
+  âœ” Given User launches CP application                                                                                                 # stepDefinitions.CPJackets.user_launches_cp_application()
+2026-07-17 23:35:34 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - closing the popup
+  âœ” Given User launches DP1 application                  # stepDefinitions.DP1Slides.user_launches_dp1_application()
+2026-07-17T18:05:39.652763400Z TestNG-PoolService-4 WARN The Logger businesslayer.DP1SlidesBL was created with the message factory org.apache.logging.log4j.message.ReusableMessageFactory@3aa21606 and is now requested with a null message factory (defaults to org.apache.logging.log4j.message.ParameterizedMessageFactory), which may create log events with unexpected formatting.
+  âœ” Given User launches DP1 application                       # stepDefinitions.DP1Slides.user_launches_dp1_application()
+2026-07-17 23:35:40 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Capturing slide count
+2026-07-17 23:35:41 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Total Slides : 5
+  âœ” Then Total number of slides should be captured            # stepDefinitions.DP1Slides.total_number_of_slides_should_be_captured()
+2026-07-17 23:35:41 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - getting Slide titles from UI
+BasePage Driver = ChromeDriver: chrome on windows (a15d064d69357955fe3eecdd3ea58274)
+2026-07-17 23:35:41 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - getting the footer links from UI
+  âœ” When User Close the popup                                                 # stepDefinitions.CPJackets.user_close_the_popup()
+2026-07-17 23:35:41 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - Clicking on ShopMenu
+  âœ” When User Close the popup                                                                                                          # stepDefinitions.CPJackets.user_close_the_popup()
+2026-07-17T18:05:41.959795700Z TestNG-PoolService-2 WARN The Logger businesslayer.DP1SlidesBL was created with the message factory org.apache.logging.log4j.message.ReusableMessageFactory@3aa21606 and is now requested with a null message factory (defaults to org.apache.logging.log4j.message.ParameterizedMessageFactory), which may create log events with unexpected formatting.
+BasePage Driver = ChromeDriver: chrome on windows (5950bfac33b20ddb6e9c2c68d59dd9df)
+BasePage Driver = ChromeDriver: chrome on windows (5950bfac33b20ddb6e9c2c68d59dd9df)
+2026-07-17 23:35:42 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Launching Application with CP url
+  âœ” When User hovers on menu item                                                                                                      # stepDefinitions.CPVideoFeeds.user_hovers_on_menu_item()
+2026-07-17 23:35:42 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Clicking on NewsAndFeaturesMenu
+2026-07-17 23:35:42 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - getting Expected Titles from JsonData
+2026-07-17 23:35:43 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Total Footer Links : 16
+Total Footer Links : 16
+  âœ” When All footer hyperlinks should be collected       # stepDefinitions.DP2FooterLinks.all_footer_hyperlinks_should_be_collected()
+2026-07-17 23:35:43 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Copying all the footerlinks to Excel file
+CSV file created successfully: target/FooterLinks.csv
+  âœ” And Footer hyperlinks should be exported to CSV file # stepDefinitions.DP2FooterLinks.footer_hyperlinks_should_be_exported_to_csv_file()
+2026-07-17 23:35:43 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Finding Duplicates using HashSet
+Duplicate Links : 0
+2026-07-17 23:35:43 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Total Duplicate Links : 0
+  âœ” And Duplicate hyperlinks should be identified        # stepDefinitions.DP2FooterLinks.duplicate_hyperlinks_should_be_identified()
+2026-07-17 23:35:43 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Completed Scenario : Validate slide count title and duration
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - validating Expected vs Actual Slide titles
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - validating Expected vs Actual Slide titles
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - validating Expected vs Actual Slide titles
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - validating Expected vs Actual Slide titles
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - validating Expected vs Actual Slide titles
+  âœ” And Title of each slide should match expected test data   # stepDefinitions.DP1Slides.title_of_each_slide_should_match_expected_test_data()
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - getting Slide Durations from UI
+  âœ” And User navigates to Shop men                                            # stepDefinitions.CPJackets.user_navigates_to_shop_men()
+2026-07-17 23:35:43 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - Selecting mens menu
+Completed scenario: Validate slide count title and duration
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Jul 17, 2026 11:35:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 150, returning the closest version; found: 147; Please update to a Selenium version that supports CDP version 150
+Jul 17, 2026 11:35:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 150, returning the closest version; found: 147; Please update to a Selenium version that supports CDP version 150
+Jul 17, 2026 11:35:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 150, returning the closest version; found: 147; Please update to a Selenium version that supports CDP version 150
+Jul 17, 2026 11:35:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 150, returning the closest version; found: 147; Please update to a Selenium version that supports CDP version 150
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify the count of video feeds under news &amp; features and also verify Number of video feeds olderthan or equal to three days&quot;, &quot;Validate Video Feeds under New &amp; Features&quot;](2)" classname="runners.TestRunner" time="24.705">
+    <system-out><![CDATA[  âœ” And User clicks on New and Features                                                                                                # stepDefinitions.CPVideoFeeds.user_clicks_on_new_and_features()
+2026-07-17 23:35:47 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Clicking on NewsAndFeaturesMenu
+Total Video Feeds : 20
+2026-07-17 23:35:47 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Total Video Feeds : 20
+  âœ” Then Total number of video feeds should be captured                                                                                # stepDefinitions.CPVideoFeeds.total_number_of_video_feeds_should_be_captured()
+2026-07-17 23:35:47 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Storing all the Feeds which are older than or equal to 3 days
+Feeds >= 3 Days : 0
+2026-07-17 23:35:48 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Feeds >= 3 Days : 0
+  âœ” And Number of video feeds older than or equal to three days should be captured                                                     # stepDefinitions.CPVideoFeeds.number_of_video_feeds_older_than_or_equal_to_three_days_should_be_captured()
+2026-07-17 23:35:48 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Completed Scenario : Verify the count of video feeds under news & features and also verify Number of video feeds olderthan or equal to three days
+Completed scenario: Verify the count of video feeds under news & features and also verify Number of video feeds olderthan or equal to three days
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Extract Jacket details from Mens category and save it in text file&quot;, &quot;Capture Mens Jackets Details&quot;](3)" classname="runners.TestRunner" time="49.381">
+    <failure message="Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: //a[text()=&apos;Men&apos;]&apos;&#10;(tried for 30 seconds with 500 milliseconds interval)" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //a[text()='Men']'
+(tried for 30 seconds with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.BasePage.waitForElementVisible(BasePage.java:29)
+	at pages.BasePage.click(BasePage.java:33)
+	at pages.CPHomePage.selectMensMenu(CPHomePage.java:55)
+	at businesslayer.CPJacketsBL.selectMensMenu(CPJacketsBL.java:33)
+	at stepDefinitions.CPJackets.user_selects_mens_category(CPJackets.java:32)
+	at ✽.User selects Mens category(file:///C:/Users/nasad/Desktop/Assesment/Assignment/src/test/resources/features/CP_Jackets.feature:11)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='Men']"}
+  (Session info: chrome=150.0.7871.115)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [910276c39af5fca8dfdde349060c70fc, findElement {using=xpath, value=//a[text()='Men']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.115, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\nasad\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49786}, goog:processID: 34432, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49786/devtoo..., se:cdpVersion: 150.0.7871.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 910276c39af5fca8dfdde349060c70fc
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:606)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:429)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:423)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:365)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:351)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:348)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:210)
+	... 6 more
+]]></failure>
+    <system-out><![CDATA[  âœ˜ And User selects Mens category                                            # stepDefinitions.CPJackets.user_selects_mens_category()
+        org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //a[text()='Men']'
+        (tried for 30 seconds with 500 milliseconds interval)
+        	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+        	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+        	at pages.BasePage.waitForElementVisible(BasePage.java:29)
+        	at pages.BasePage.click(BasePage.java:33)
+        	at pages.CPHomePage.selectMensMenu(CPHomePage.java:55)
+        	at businesslayer.CPJacketsBL.selectMensMenu(CPJacketsBL.java:33)
+        	at stepDefinitions.CPJackets.user_selects_mens_category(CPJackets.java:32)
+        	at âœ½.User selects Mens category(file:///C:/Users/nasad/Desktop/Assesment/Assignment/src/test/resources/features/CP_Jackets.feature:11)
+        Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='Men']"}
+          (Session info: chrome=150.0.7871.115)
+        For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+        Build info: version: '4.43.0', revision: 'dd0f534'
+        System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+        Driver info: org.openqa.selenium.chrome.ChromeDriver
+        Command: [910276c39af5fca8dfdde349060c70fc, findElement {using=xpath, value=//a[text()='Men']}]
+        Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.115, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\nasad\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49786}, goog:processID: 34432, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49786/devtoo..., se:cdpVersion: 150.0.7871.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+        Session ID: 910276c39af5fca8dfdde349060c70fc
+        	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+        	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+        	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+        	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+        	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+        	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+        	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:606)
+        	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+        	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+        	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:429)
+        	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:423)
+        	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+        	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+        	at jdk.proxy2/jdk.proxy2.$Proxy36.isDisplayed(Unknown Source)
+        	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:365)
+        	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:351)
+        	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:348)
+        	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:210)
+        	... 6 more
+  â†· When user selects jackets radio button                                    # stepDefinitions.CPJackets.user_selects_jackets_radio_button()
+  â†· And User retrieves all Jackets titles and prices from all paginated pages # stepDefinitions.CPJackets.user_retrieves_all_jackets_titles_and_prices_from_all_paginated_pages()
+  â†· And Jacket information should be written into a text file                 # stepDefinitions.CPJackets.jacket_information_should_be_written_into_a_text_file()
+  â†· And Generated text file should be attached to execution report            # stepDefinitions.CPJackets.generated_text_file_should_be_attached_to_execution_report()
+2026-07-17 23:36:13 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - Completed Scenario : Extract Jacket details from Mens category and save it in text file
+
+        Embedding Extract Jacket details from Mens category and save it in text file [image/png 35517 bytes]
+
+Completed scenario: Extract Jacket details from Mens category and save it in text file
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate slide count title and duration&quot;, &quot;Validate Ticket Slides&quot;](4)" classname="runners.TestRunner" time="59.886">
+    <system-out><![CDATA[2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - getting Expected duration from JsonData
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Parsing Map object to validate or to use assertions
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Asserting Duration
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Asserting Duration
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Asserting Duration
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Asserting Duration
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Asserting Duration
+  âœ” And Duration of each slide should match expected duration # stepDefinitions.DP1Slides.duration_of_each_slide_should_match_expected_duration()
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Completed Scenario : Validate slide count title and duration
+Completed scenario: Validate slide count title and duration
+]]></system-out>
+  </testcase>
+</testsuite>

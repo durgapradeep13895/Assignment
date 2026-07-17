@@ -1,0 +1,6 @@
+stepDefinitions\CPVideoFeeds.class
+stepDefinitions\CPJackets.class
+runners\TestRunner.class
+stepDefinitions\DP2FooterLinks.class
+hooks\CucumberHooks.class
+stepDefinitions\DP1Slides.class

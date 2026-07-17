@@ -1,0 +1,44 @@
+2026-07-17 23:35:25 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Starting Scenario : Verify the count of video feeds under news & features and also verify Number of video feeds olderthan or equal to three days
+2026-07-17 23:35:25 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Starting Scenario : Validate slide count title and duration
+2026-07-17 23:35:25 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Starting Scenario : Validate slide count title and duration
+2026-07-17 23:35:25 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - Starting Scenario : Extract Jacket details from Mens category and save it in text file
+2026-07-17 23:35:30 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Launching Application with DP1 url
+2026-07-17 23:35:30 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - Launching Application with CP url
+2026-07-17 23:35:30 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Launching Application with CP url
+2026-07-17 23:35:31 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Launching Application with DP1 url
+2026-07-17 23:35:34 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - closing the popup
+2026-07-17 23:35:34 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - closing the popup
+2026-07-17 23:35:40 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Capturing slide count
+2026-07-17 23:35:41 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Total Slides : 5
+2026-07-17 23:35:41 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - getting Slide titles from UI
+2026-07-17 23:35:41 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - getting the footer links from UI
+2026-07-17 23:35:41 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - Clicking on ShopMenu
+2026-07-17 23:35:42 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Launching Application with CP url
+2026-07-17 23:35:42 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Clicking on NewsAndFeaturesMenu
+2026-07-17 23:35:42 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - getting Expected Titles from JsonData
+2026-07-17 23:35:43 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Total Footer Links : 16
+2026-07-17 23:35:43 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Copying all the footerlinks to Excel file
+2026-07-17 23:35:43 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Finding Duplicates using HashSet
+2026-07-17 23:35:43 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Total Duplicate Links : 0
+2026-07-17 23:35:43 [TestNG-PoolService-4] INFO  businesslayer.DP1SlidesBL - Completed Scenario : Validate slide count title and duration
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - validating Expected vs Actual Slide titles
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - validating Expected vs Actual Slide titles
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - validating Expected vs Actual Slide titles
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - validating Expected vs Actual Slide titles
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - validating Expected vs Actual Slide titles
+2026-07-17 23:35:43 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - getting Slide Durations from UI
+2026-07-17 23:35:43 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - Selecting mens menu
+2026-07-17 23:35:47 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Clicking on NewsAndFeaturesMenu
+2026-07-17 23:35:47 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Total Video Feeds : 20
+2026-07-17 23:35:47 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Storing all the Feeds which are older than or equal to 3 days
+2026-07-17 23:35:48 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Feeds >= 3 Days : 0
+2026-07-17 23:35:48 [TestNG-PoolService-2] INFO  businesslayer.DP1SlidesBL - Completed Scenario : Verify the count of video feeds under news & features and also verify Number of video feeds olderthan or equal to three days
+2026-07-17 23:36:13 [TestNG-PoolService-1] INFO  businesslayer.DP1SlidesBL - Completed Scenario : Extract Jacket details from Mens category and save it in text file
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - getting Expected duration from JsonData
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Parsing Map object to validate or to use assertions
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Asserting Duration
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Asserting Duration
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Asserting Duration
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Asserting Duration
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Asserting Duration
+2026-07-17 23:36:24 [TestNG-PoolService-3] INFO  businesslayer.DP1SlidesBL - Completed Scenario : Validate slide count title and duration
